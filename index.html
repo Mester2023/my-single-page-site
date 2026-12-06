@@ -1,23 +1,24 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Personal portfolio — designer & developer crafting thoughtful digital experiences.">
+  <meta name="description" content="Personal portfolio â€” designer & developer crafting thoughtful digital experiences.">
   <title>Alex Morgan | Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg: #fbfaf8;
-      --bg-alt: #f2efeb;
-      --ink: #1f1e1c;
-      --muted: #6a6762;
-      --line: #e3dfd9;
-      --accent: #2f6f62;
-      --accent-dark: #24564c;
-      --card: #ffffff;
+      color-scheme: dark;
+      --bg: #141311;
+      --bg-alt: #1b1a18;
+      --ink: #f1eeea;
+      --muted: #b8b3ac;
+      --line: #33312e;
+      --accent: #7fc2ad;
+      --accent-dark: #9ad3c2;
+      --card: #1f1e1c;
       --radius: 10px;
       --max: 1120px;
       --transition: 220ms ease;
@@ -80,13 +81,13 @@
     .btn:hover { transform: translateY(-1px); }
     .btn-primary {
       background: var(--accent);
-      color: #fff;
+      color: #141311;
     }
-    .btn-primary:hover { background: var(--accent-dark); }
+    .btn-primary:hover { background: var(--accent-dark); color: #141311; }
     .btn-outline {
       background: transparent;
       color: var(--ink);
-      border-color: #cfcac3;
+      border-color: #4a4845;
     }
     .btn-outline:hover { border-color: var(--ink); }
 
@@ -97,14 +98,14 @@
       left: 0;
       width: 100%;
       z-index: 100;
-      background: rgba(251, 250, 248, 0.92);
+      background: rgba(20, 19, 17, 0.92);
       backdrop-filter: saturate(120%) blur(10px);
       border-bottom: 1px solid transparent;
       transition: border-color var(--transition), box-shadow var(--transition);
     }
     .site-header.scrolled {
       border-bottom-color: var(--line);
-      box-shadow: 0 2px 12px rgba(0,0,0,0.03);
+      box-shadow: 0 2px 12px rgba(0,0,0,0.25);
     }
     .nav {
       min-height: 72px;
@@ -236,7 +237,7 @@
       align-items: start;
     }
     .about-visual {
-      background: #e9e6e1;
+      background: #252422;
       border-radius: var(--radius);
       aspect-ratio: 4 / 5;
       position: relative;
@@ -251,13 +252,13 @@
       justify-content: flex-end;
       padding: 36px;
       background:
-        linear-gradient(180deg, rgba(233,230,225,0.0) 0%, rgba(210, 204, 196, 0.25) 100%),
-        radial-gradient(ellipse at 30% 20%, #f5f2ee 0%, #e6e1da 60%, #d9d3ca 100%);
+        linear-gradient(180deg, rgba(37,36,34,0.0) 0%, rgba(20,19,17,0.45) 100%),
+        radial-gradient(ellipse at 30% 20%, #3a3835 0%, #2a2826 60%, #1f1e1c 100%);
     }
     .about-visual-mark {
       width: 72px;
       height: 72px;
-      border: 2px solid rgba(47, 111, 98, 0.35);
+      border: 2px solid rgba(127, 194, 173, 0.35);
       border-radius: 50%;
       margin-bottom: auto;
       margin-top: 8px;
@@ -270,12 +271,12 @@
       left: 18px;
       width: 72px;
       height: 72px;
-      border: 2px solid rgba(31, 30, 28, 0.12);
+      border: 2px solid rgba(241, 238, 234, 0.12);
       border-radius: 50%;
     }
     .about-visual-caption {
       font-size: 0.82rem;
-      color: #6a665f;
+      color: #a8a39c;
       letter-spacing: 0.04em;
       text-transform: uppercase;
       font-weight: 500;
@@ -300,7 +301,7 @@
       font-weight: 600;
       text-transform: uppercase;
       letter-spacing: 0.1em;
-      color: #8a8680;
+      color: #a39e97;
       margin-bottom: 6px;
     }
     .detail-value {
@@ -347,9 +348,9 @@
       padding: 10px 18px;
       font-size: 0.84rem;
       font-weight: 500;
-      color: #4a4743;
-      background: #f3f1ed;
-      border: 1px solid #e6e2dc;
+      color: #d8d4ce;
+      background: #262524;
+      border: 1px solid #3a3836;
       border-radius: 4px;
     }
 
@@ -385,7 +386,7 @@
     }
     .project-card:hover {
       transform: translateY(-3px);
-      box-shadow: 0 12px 28px rgba(31, 30, 28, 0.06);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.28);
     }
     .project-thumb {
       aspect-ratio: 4 / 3;
@@ -401,21 +402,21 @@
       padding: 24px;
     }
     .thumb-a {
-      background: linear-gradient(160deg, #dde7e3 0%, #c5d6cf 45%, #b7c9c2 100%);
+      background: linear-gradient(160deg, #2f3a36 0%, #3a4a44 45%, #445750 100%);
     }
     .thumb-b {
-      background: linear-gradient(160deg, #e8e1d8 0%, #d9d0c3 50%, #cdc2b2 100%);
+      background: linear-gradient(160deg, #3d3832 0%, #4a433a 50%, #5a5146 100%);
     }
     .thumb-c {
-      background: linear-gradient(160deg, #dddce3 0%, #cac8d6 50%, #bbb8ca 100%);
+      background: linear-gradient(160deg, #35343c 0%, #42404c 50%, #4f4c5c 100%);
     }
     .project-thumb-label {
       font-size: 0.72rem;
       font-weight: 600;
       letter-spacing: 0.12em;
       text-transform: uppercase;
-      color: rgba(31,30,28,0.55);
-      background: rgba(255,255,255,0.55);
+      color: rgba(241,238,234,0.72);
+      background: rgba(20,19,17,0.45);
       padding: 8px 12px;
       border-radius: 4px;
       backdrop-filter: blur(4px);
@@ -432,7 +433,7 @@
       font-weight: 600;
       letter-spacing: 0.08em;
       text-transform: uppercase;
-      color: #8a8680;
+      color: #a39e97;
     }
     .project-body h3 {
       font-size: 1.25rem;
@@ -490,7 +491,7 @@
     .contact-method-icon {
       width: 44px;
       height: 44px;
-      background: #f3f1ed;
+      background: #262524;
       border: 1px solid var(--line);
       border-radius: 8px;
       display: flex;
@@ -505,7 +506,7 @@
       font-weight: 600;
       text-transform: uppercase;
       letter-spacing: 0.1em;
-      color: #8a8680;
+      color: #a39e97;
       margin-bottom: 4px;
     }
     .contact-method-value {
@@ -518,7 +519,7 @@
       color: var(--accent);
     }
     .contact-form-wrap {
-      background: #fff;
+      background: #1a1918;
       border: 1px solid var(--line);
       border-radius: var(--radius);
       padding: 36px;
@@ -536,7 +537,7 @@
       font-size: 0.84rem;
       font-weight: 600;
       margin-bottom: 8px;
-      color: #3a3937;
+      color: #d9d5cf;
     }
     .field input,
     .field textarea {
@@ -545,19 +546,19 @@
       font: inherit;
       font-size: 0.92rem;
       color: var(--ink);
-      background: #fcfcfa;
-      border: 1px solid #d8d4ce;
+      background: #232221;
+      border: 1px solid #3f3d3a;
       border-radius: 6px;
       outline: none;
       transition: border-color var(--transition), box-shadow var(--transition);
       min-width: 0;
     }
     .field input::placeholder,
-    .field textarea::placeholder { color: #a9a59e; }
+    .field textarea::placeholder { color: #7f7b75; }
     .field input:focus,
     .field textarea:focus {
-      border-color: #8fb5ab;
-      box-shadow: 0 0 0 3px rgba(47, 111, 98, 0.08);
+      border-color: #7fc2ad;
+      box-shadow: 0 0 0 3px rgba(127, 194, 173, 0.12);
     }
     .field textarea {
       resize: vertical;
@@ -567,7 +568,7 @@
     .form-note {
       margin-top: 14px;
       font-size: 0.8rem;
-      color: #8a8680;
+      color: #a39e97;
     }
     .form-status {
       margin-top: 14px;
@@ -640,7 +641,7 @@
         top: calc(100% + 1px);
         left: 0;
         right: 0;
-        background: rgba(251, 250, 248, 0.98);
+        background: rgba(20, 19, 17, 0.98);
         border-bottom: 1px solid var(--line);
         padding: 20px 24px 28px;
         flex-direction: column;
@@ -705,7 +706,7 @@
           <p class="eyebrow">Designer &amp; Front-End Developer</p>
           <h1>Building clear, thoughtful <span class="accent">digital experiences.</span></h1>
           <p class="hero-lead">
-            I’m Alex Morgan, a freelance designer and developer based in Portland. I help businesses
+            Iâ€™m Alex Morgan, a freelance designer and developer based in Portland. I help businesses
             and individuals turn ideas into well-crafted websites that are easy to use and built to last.
           </p>
           <div class="hero-actions">
@@ -754,7 +755,7 @@
             how something looks and how it works.
           </p>
           <p>
-            When I’m not at my desk, you’ll usually find me exploring local coffee shops, reading
+            When Iâ€™m not at my desk, youâ€™ll usually find me exploring local coffee shops, reading
             about architecture, or out on a long walk. I value clarity, honesty, and the kind of
             details that make a product feel considered.
           </p>
@@ -875,10 +876,10 @@
       <div class="container contact-grid">
         <div class="contact-info">
           <p class="section-label">Contact</p>
-          <h2 class="section-title" id="contact-heading">Let’s work together.</h2>
+          <h2 class="section-title" id="contact-heading">Letâ€™s work together.</h2>
           <p>
-            Have a project in mind, or just want to say hello? I’d love to hear from you.
-            Fill out the form and I’ll get back to you soon.
+            Have a project in mind, or just want to say hello? Iâ€™d love to hear from you.
+            Fill out the form and Iâ€™ll get back to you soon.
           </p>
           <div class="contact-methods">
             <div class="contact-method">
@@ -1027,7 +1028,7 @@
         if (!name || !email || !message) {
           status.textContent = 'Please fill in your name, email, and message.';
           status.classList.add('show');
-          status.style.color = '#a14a3a';
+          status.style.color = '#e07a6a';
           return;
         }
 
@@ -1035,7 +1036,7 @@
         if (!emailPattern.test(email)) {
           status.textContent = 'Please enter a valid email address.';
           status.classList.add('show');
-          status.style.color = '#a14a3a';
+          status.style.color = '#e07a6a';
           return;
         }
 
@@ -1047,10 +1048,13 @@
 
         status.textContent = 'Opening your email client...';
         status.classList.add('show');
-        status.style.color = '#2f6f62';
+        status.style.color = '#7fc2ad';
         window.location.href = mailto;
       });
     })();
   </script>
 </body>
 </html>
+
+
+
